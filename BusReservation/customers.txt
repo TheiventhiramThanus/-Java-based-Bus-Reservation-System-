@@ -1,0 +1,11 @@
+C001,thanus,0762920381,thanu@gmail.com,jaffna,18
+C002,kaji,0766666666,kaji@gamil.com,vavuniya,27
+C003,thiru,0888888888,than@gmail.com,colombo,33
+C004,thirumal,0888888888,than@gmail.com,jaf,37
+C005,thanu,0762920381,thnu@gmail.com,jaffna,42
+C006,sanjay,0762930381,thanu@gmail.com,vavuniya,24
+C007,niki,1234567894,niki@gmail.com,Jaffna,28
+C008,kaji,0766666666,kaji@gamil.com,vavuniya,35
+C009,thirumal,0888888888,than@gmail.com,kandy,41
+C010,thanushek,0762920381,thnu@gmail.com,jaffna,50
+

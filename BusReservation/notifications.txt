@@ -1,0 +1,16 @@
+C001,1,4,We apologize, but your booking for seat 4 on bus 1 was canceled. Thank you for your understanding!
+C002,1,4,The seat 4 (after your seat 3) on bus 1 was canceled and is now available.
+C015,20,2,We apologize, but your booking for seat 2 on bus 20 was canceled. Thank you for your understanding!
+C003,004,1,We apologize, but your booking for seat 1 on bus 004 was canceled. Thank you for your understanding!
+C001,004,1,The seat 1 (before your seat 2) on bus 004 was canceled and is now available.
+C016,B100,5,We apologize, but your booking for seat 5 on bus B100 was canceled. Thank you for your understanding!
+C016,B030,2,We apologize, but your booking for seat 2 on bus B030 was canceled. Thank you for your understanding!
+C003,B030,2,The seat 2 (after your seat 1) on bus B030 was canceled and is now available.
+C001,B030,2,The seat 2 (before your seat 3) on bus B030 was canceled and is now available.
+C005,B110,10,Your booking for seat 10 on bus B110 was canceled.
+C014,1,4,Your booking for seat 4 on bus 1 was canceled.
+C002,1,4,The seat 4 (after your seat 3) on bus 1 was canceled and is now available.
+C016,B100,5,Your booking for seat 5 on bus B100 was canceled.
+C014,B033,8,Your booking for seat 8 on bus B033 was canceled.
+C003,B033,8,The seat 8 (after your seat 7) on bus B033 was canceled and is now available.
+C002,B033,8,The seat 8 (before your seat 9) on bus B033 was canceled and is now available.

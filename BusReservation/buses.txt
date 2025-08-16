@@ -1,0 +1,13 @@
+001,50,jaf,jaf,10:11 AM,false,3000.0
+1,10,jaffna,vavuniya,10:11 AM,true,1230.0
+002,12,kilinochchi,mannar,12:50 AM,false,850.0
+b004,20,jaffna,colombo,10:00 AM,true,2000.0
+004,3,jaffna,colombo,12:00 AM,true,1000.0
+11,12,jaf,vavuniya,12:12 AM,false,1200.0
+b001,10,jaffna,colombo,03:00 AM,true,1500.0
+20,5,kilinochchi,kandy,06:00 PM,true,3000.0
+10,10,jaffna,colombo,03:00 PM,true,3500.0
+B100,15,vavuniya,jaffna,05:00 AM,true,3300.0
+B030,5,jaffna,kandy,09:00 AM,true,4000.0
+B033,10,jaffna,colombo,02:00 AM,true,2000.0
+B110,15,jaffna,colombo,09:00 AM,true,3000.0
